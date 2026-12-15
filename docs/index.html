@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Oishii Nana · 卫月汉化库</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#223d35;--muted:#536d61;--leaf:#21604e;--pink:#ef906d;--rule:#dce3d9}
+body{margin:0;background:#faf9f1;color:var(--ink);font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1030px;padding:0 6% 35px;margin:auto}
+header,footer,section>div,.address{display:flex;gap:14px;align-items:center;justify-content:space-between}
+header{padding:23px 0;border-bottom:1px solid var(--rule);font-size:14px}
+header b{font:bold 23px Georgia,serif;letter-spacing:-.7px}
+a{color:var(--leaf);text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:1fr 33%;align-items:center;padding:52px 0 34px}
+small{font:bold 12px/1.5 Consolas,monospace;letter-spacing:2px;color:var(--leaf)}
+h1{font:normal clamp(42px,7.7vw,84px)/1.05 Georgia,serif;letter-spacing:-.058em;margin:12px 0 16px}
+h1 em{font-weight:400;color:var(--leaf)}
+p,footer{color:var(--muted);margin:0}
+svg{width:100%;max-height:230px}
+.box{padding:24px 28px;border:1px solid #ccdcca;border-radius:20px;background:#e5efdf}
+.address{margin:10px 0;flex-wrap:wrap}
+input{font:16px/1.5 Consolas,monospace;background:#fffef9;border:1px solid #d7dfd4;border-radius:10px;min-width:0;flex:1;padding:12px;color:var(--ink)}
+button{padding:13px 22px;border:none;border-radius:10px;background:var(--leaf);color:white;font-weight:bold;line-height:1.6;font-family:inherit;font-size:15px;cursor:pointer}
+button:hover{background:#123f33}button:disabled{opacity:.55;cursor:default}
+.box p{font-size:14px}section{padding:36px 0 4px}
+h2{margin:0;font-size:21px}
+ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:0;margin:18px 0 0;counter-reset:steps}
+li{border-top:1px solid var(--rule);padding:13px 2px;color:var(--muted);font-size:15px}
+li:before{counter-increment:steps;content:"0" counter(steps);color:#ad4725;display:block;font:bold 14px/2 Consolas,monospace}
+li b{display:block;color:var(--ink);font-size:17px;margin:3px 0}
+#list{display:grid;gap:12px;align-items:stretch;justify-content:stretch;margin:16px 0}
+article,.empty{border:1px solid var(--rule);border-radius:14px;padding:20px;background:#fffef9;overflow-wrap:anywhere}
+article span{font:14px Consolas,monospace;color:var(--leaf);margin-left:12px}
+footer{font-size:13px;border-top:1px solid var(--rule);margin-top:28px;padding-top:18px}
+@media(max-width:680px){.hero{grid-template-columns:1fr 24%;padding:34px 0 26px}.hero p{font-size:14px}h1{font-size:clamp(32px,9.6vw,56px)}.box{padding:17px}.address{display:grid;grid-template-columns:1fr;gap:9px}input{width:100%;font-size:14px}ol{grid-template-columns:1fr;gap:0}li{padding-left:40px;position:relative}li:before{position:absolute;left:0;top:17px}header b{font-size:19px}footer{align-items:start;flex-direction:column}}
+</style>
+<main>
+<header><b>Oishii Nana</b><span>卫月 · 简体中文</span></header>
+<div class="hero">
+<div><small>DALAMUD &nbsp; / &nbsp; ZH-CN</small><h1>Oishii <em>Nana</em></h1><p>FFXIV 卫月插件汉化库<br>添加一次，在游戏里安装和更新汉化版。</p></div>
+<svg viewBox="0 0 290 210" role="img" aria-label="一盘抹茶、白玉和樱花色的猫咪团子">
+<circle fill="#ffe5ca" cx="147" cy="104" r="98"/>
+<ellipse fill="#cdd9c4" cx="144" cy="169" rx="126" ry="19"/>
+<path fill="#54806c" d="M12 145 Q23 187 144 184 Q264 186 278 145Z"/>
+<ellipse fill="#fffdf1" cx="145" cy="146" rx="133" ry="28" stroke="#274d41" stroke-width="3"/>
+<defs><g id="cat" stroke="#274d41" stroke-width="3.1" stroke-linejoin="round">
+<path d="M-43 -14 Q-44 -55 -33 -55 L-14 -41 Q0 -46 14 -41 L33 -55 Q44 -55 43 -14 C67 53 -67 53 -43 -14Z"/>
+<path d="M-15 -6v5 M15 -6v5 M-7 4q4 6 7 0q4 6 7 0" fill="none" stroke-linecap="round"/>
+<path d="M-27 4h5 M22 4h5" stroke="#e88b77" stroke-width="6" stroke-linecap="round"/></g></defs>
+<use href="#cat" transform="translate(144 81)" fill="#fffcf3"/>
+<use href="#cat" transform="translate(94 122) rotate(-7)" fill="#b3d49e"/>
+<use href="#cat" transform="translate(193 122) rotate(6)" fill="#ffbaa8"/>
+<path fill="#ec835f" d="M49 29l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM237 12l4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/>
+</svg></div>
+<div class="box">
+<label for="url"><b>第三方插件仓库地址</b></label>
+<div class="address"><input id="url" readonly value="尚未连接仓库"><button id="copy" disabled>复制地址</button></div>
+<p id="info" role="status">请只添加你信任的第三方仓库。</p>
+</div>
+<section><h2>添加到卫月</h2>
+<ol><li><b>打开设置</b>在游戏内打开卫月设置，进入「实验性功能」。</li>
+<li><b>添加仓库</b>将上方地址粘贴到第三方插件仓库栏，点「＋」，启用并保存。</li>
+<li><b>安装汉化版</b>打开插件安装器，按下方名称搜索。若已装原版，请先备份配置并确认来源。</li></ol></section>
+<section><div><h2>已上架插件</h2><a href="./repo.json">查看清单 ↗</a></div><div id="list" aria-live="polite"><p class="empty">正在读取清单…</p></div></section>
+<footer><span>Oishii Nana · 非官方社区汉化项目</span><span>与 Square Enix 和 Dalamud 官方无隶属关系</span></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), url=$('url'), copy=$('copy'), list=$('list'), info=$('info');
+const note=t=>{const p=document.createElement('p');p.className='empty';p.textContent=t;list.replaceChildren(p)};
+url.onclick=()=>url.select();
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(url.value);info.textContent='地址已复制，可粘贴到卫月设置中。'}catch{url.select();info.textContent='已选中地址，请按 Ctrl+C 复制。'}};
+async function start(){
+ if(location.protocol==='file:'){
+   url.value='本地预览 · 尚未连接线上仓库';info.textContent='部署后会自动显示本站的 repo.json 地址。';note('本地预览不加载在线列表。');return;
+ }
+ url.value=new URL('./repo.json',location.href).href;
+ try{
+   const r=await fetch(url.value,{cache:'no-store'});if(!r.ok)throw Error();
+   const items=await r.json();if(!Array.isArray(items))throw Error();
+   if(!items.length){note('首批汉化插件尚未上架。');info.textContent='当前清单为空，上架后即可复制地址。';return}
+   const cards=items.map(m=>{
+     const a=document.createElement('article'),b=document.createElement('b'),v=document.createElement('span'),p=document.createElement('p');
+     b.textContent=m.Name;v.textContent='v'+m.AssemblyVersion+' · API '+m.DalamudApiLevel;
+     p.textContent=m.Punchline||m.Description;a.append(b,v,p);return a});
+   list.replaceChildren(...cards);copy.disabled=false;
+ }catch{note('清单读取失败，请稍后刷新。');info.textContent='暂时无法验证仓库地址。'}
+}
+start();
+</script>
+</html>
