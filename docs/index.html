@@ -39,7 +39,7 @@ footer{font-size:13px;border-top:1px solid var(--rule);margin-top:28px;padding-t
 <main>
 <header><b>Oishii Nana</b><span>卫月 · 简体中文</span></header>
 <div class="hero">
-<div><small>DALAMUD &nbsp; / &nbsp; ZH-CN</small><h1>Oishii <em>Nana</em></h1><p>FFXIV 卫月插件汉化库<br>添加一次，在游戏里安装和更新汉化版。</p></div>
+<div><small>DALAMUD &nbsp; / &nbsp; ZH-CN</small><h1>Oishii <em>Nana</em></h1><p>FFXIV 卫月插件汉化库<br>简中预览版 · 仅限成人 · 未实机验证</p></div>
 <svg viewBox="0 0 290 210" role="img" aria-label="一盘抹茶、白玉和樱花色的猫咪团子">
 <circle fill="#ffe5ca" cx="147" cy="104" r="98"/>
 <ellipse fill="#cdd9c4" cx="144" cy="169" rx="126" ry="19"/>
@@ -57,7 +57,7 @@ footer{font-size:13px;border-top:1px solid var(--rule);margin-top:28px;padding-t
 <div class="box">
 <label for="url"><b>第三方插件仓库地址</b></label>
 <div class="address"><input id="url" readonly value="尚未连接仓库"><button id="copy" disabled>复制地址</button></div>
-<p id="info" role="status">请只添加你信任的第三方仓库。</p>
+<p id="info" role="status">预览版可能仍有英文或兼容问题。请先备份配置，勿与同名原版同时安装。</p>
 </div>
 <section><h2>添加到卫月</h2>
 <ol><li><b>打开设置</b>在游戏内打开卫月设置，进入「实验性功能」。</li>
@@ -83,7 +83,10 @@ async function start(){
    const cards=items.map(m=>{
      const a=document.createElement('article'),b=document.createElement('b'),v=document.createElement('span'),p=document.createElement('p');
      b.textContent=m.Name;v.textContent='v'+m.AssemblyVersion+' · API '+m.DalamudApiLevel;
-     p.textContent=m.Punchline||m.Description;a.append(b,v,p);return a});
+     p.textContent=m.Punchline||m.Description;a.append(b,v,p);
+     const source=(m.Description||'').match(/https:\/\/oishii-nana\.github\.io\/oishii-nana\/[\w.-]+-source\.zip$/);
+     if(source){const l=document.createElement('a');l.href=source[0];l.textContent='源码、汉化词条与许可 ↗';a.append(l)}
+     return a});
    list.replaceChildren(...cards);copy.disabled=false;
  }catch{note('清单读取失败，请稍后刷新。');info.textContent='暂时无法验证仓库地址。'}
 }
