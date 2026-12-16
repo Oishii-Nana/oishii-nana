@@ -57,7 +57,7 @@ footer{font-size:13px;border-top:1px solid var(--rule);margin-top:28px;padding-t
 <div class="box">
 <label for="url"><b>第三方插件仓库地址</b></label>
 <div class="address"><input id="url" readonly value="尚未连接仓库"><button id="copy" disabled>复制地址</button></div>
-<p id="info" role="status">原版与简中版共用本机预设。请先关闭当前版本，再启用另一版，不要同时启用。首次合并同名预设以原版为准，账号、配对和控制权限仍分开。Entwine 单词名在原版中会加上 Nana。</p>
+<p id="info" role="status">原版与简中版共用本机预设。请先关闭当前版本，再启用另一版，不要同时启用。首次合并同名预设以原版为准，账号、配对和控制权限仍分开。Entwine 单词名在原版中会加上 Nana。简中版内置 Heel 2；启用 Simple Heels 后可在搭档详情中调整鞋子和动作偏移。</p>
 </div>
 <section><h2>添加到卫月</h2>
 <ol><li><b>打开设置</b>在游戏内打开卫月设置，进入「实验性功能」。</li>
@@ -84,7 +84,7 @@ async function start(){
      const a=document.createElement('article'),b=document.createElement('b'),v=document.createElement('span'),p=document.createElement('p');
      b.textContent=m.Name;v.textContent='v'+m.AssemblyVersion+' · API '+m.DalamudApiLevel;
      p.textContent=m.Punchline||m.Description;a.append(b,v,p);
-     const source=/^OishiiNana(Slappy|Entwine|Oathbound)$/.test(m.InternalName) && /^\d+(\.\d+){2,3}$/.test(m.AssemblyVersion) ? ['./'+m.InternalName+'-'+m.AssemblyVersion+'-zh4-source.zip'] : null;
+     const source=/^OishiiNana(Slappy|Entwine|Oathbound)$/.test(m.InternalName) && /^\d+(\.\d+){2,3}$/.test(m.AssemblyVersion) ? ['./'+m.InternalName+'-'+m.AssemblyVersion+(m.InternalName==='OishiiNanaEntwine'?'-zh5-source.zip':'-zh4-source.zip')] : null;
      if(source){const l=document.createElement('a');l.href=source[0];l.textContent='源码、汉化词条与许可 ↗';a.append(l)}
      return a});
    list.replaceChildren(...cards);copy.disabled=false;
