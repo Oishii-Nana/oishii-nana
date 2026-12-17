@@ -100,5 +100,38 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/RaylaPetal/Oathbound",
     "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/Oathbound/master/Oathbound.Plugin/images/icon.png"
+  },
+  {
+    "Author": "Rayla Petal",
+    "Name": "Corruption · 简中（Oishii Nana）",
+    "InternalName": "OishiiNanaCorruption",
+    "AssemblyVersion": "0.4.1.0",
+    "Description": "仅限成年人（18+）。原作者 Rayla Petal，简中维护 Oishii Nana。请勿与原版同时启用。与原版共用本机角色进度、动作和设置，首次加载自动备份。双方在附近播放各自选定的模组动画时获得经验与兴奋度。可解锁阶段、羁绊和称号，使用罪币购物，也可选择开启怀孕系统。进度保存在本机。\r\n需要 Penumbra、SimpleHeels 及 Lightless 等同步服务。Cummy、Glamourer、Moodles 和 Intiface Central 为可选插件。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Oishii-Nana/oishii-nana",
+    "Tags": [
+      "nsfw",
+      "penumbra",
+      "scene",
+      "progression",
+      "Oishii Nana",
+      "汉化",
+      "简中",
+      "Corruption"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/corruption/main/Corruption/images/icon.png",
+    "Punchline": "与附近玩家一起播放动作，获得堕落进度（简体中文测试版）。",
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1797485218,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.1.0-3f4c8a40a076c88a5b37b60a43feb9293960703f56804478f9a45b9968da1d97.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.1.0-3f4c8a40a076c88a5b37b60a43feb9293960703f56804478f9a45b9968da1d97.zip",
+    "Changelog": "简中 zh3：补充界面、性格、称号、商店、目标和名牌汉化。启动时核对 Glamourer 外观。与原版共用进度、动作及设置，切换版本请先停用当前版本。"
   }
 ]
