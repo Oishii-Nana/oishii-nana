@@ -133,5 +133,34 @@
     "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.1.0-3f4c8a40a076c88a5b37b60a43feb9293960703f56804478f9a45b9968da1d97.zip",
     "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.1.0-3f4c8a40a076c88a5b37b60a43feb9293960703f56804478f9a45b9968da1d97.zip",
     "Changelog": "简中 zh3：补充界面、性格、称号、商店、目标和名牌汉化。启动时核对 Glamourer 外观。与原版共用进度、动作及设置，切换版本请先停用当前版本。"
+  },
+  {
+    "Author": "SoloDance",
+    "Name": "SoloDance 单人群舞（实验版）",
+    "InternalName": "SoloDance",
+    "AssemblyVersion": "0.6.5.0",
+    "Description": "本地排练默认移动不停，支持实验性「玩偶 1P」录制导出。默认跟随本人的 Glamourer、Penumbra 和 Customize+。可逐舞位指定外观、合集、体型或导入 MCDF。解析舞包，在本地编排并播放独立舞位。输入 /solodance，紧急停止 /solodance stop。需 Penumbra，集体动作模式另需 Brio。",
+    "Punchline": "单人编排多人舞蹈，国服 API 15 实验版",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "Tags": [
+      "舞蹈",
+      "拍照",
+      "SoloDance",
+      "Oishii Nana",
+      "Penumbra"
+    ],
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "RepoUrl": "https://github.com/Oishii-Nana/oishii-nana",
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": false,
+    "LastUpdate": 1797520873,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/SoloDance-0.6.5.0-41fea2919c506fa4314a45974da9e3e2ea0c660ffd81da8668122ff2b82c2a2f.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/SoloDance-0.6.5.0-41fea2919c506fa4314a45974da9e3e2ea0c660ffd81da8668122ff2b82c2a2f.zip",
+    "Changelog": "国服实验版 0.6.5：适配 Dalamud 15.0.4.3，保留伴舞手部显隐、GLA 设计和 PEN 合集修复。尚未实机验证。使用开发插件的用户请先停用手动版，避免重复加载。"
   }
 ]
