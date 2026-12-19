@@ -168,15 +168,16 @@
     "InternalName": "Resonance",
     "Author": "Resonance",
     "Description": "使用 /resonance 或 /reson 打开。支持好友配对与五类控制权限，配对后默认全部开启。默认监听私聊，白名单为空时不触发。",
-    "AssemblyVersion": "0.1.36.0",
+    "AssemblyVersion": "0.1.37.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797706396,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.36.0-a8647606c8e0746a1c6fad38665eb43c9ea97b3fefee2e6abd951413ec26a844.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.36.0-a8647606c8e0746a1c6fad38665eb43c9ea97b3fefee2e6abd951413ec26a844.zip",
+    "LastUpdate": 1797709389,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-d70d7ad3d0a6c76848b10714d979687878893a87a059d396382f6e5177774209.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-d70d7ad3d0a6c76848b10714d979687878893a87a059d396382f6e5177774209.zip",
     "Punchline": "查看角色的动作替换，按好友分享动作。",
-    "Changelog": "新增好友备注、暂停配对、拉黑与分类权限管理。尚未完成游戏内验证，已安装开发版的用户请先停用开发版。"
+    "Changelog": "启用紫底提线人偶图标。修复后台同步时复制 UID、解除配对、拉黑等按钮反复变灰的问题，保留二次确认。",
+    "IconUrl": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-icon.png"
   }
 ]
