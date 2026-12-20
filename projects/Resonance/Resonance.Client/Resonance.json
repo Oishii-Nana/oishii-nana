@@ -1,0 +1,11 @@
+{
+  "IconUrl": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-icon.png",
+  "Name": "Resonance（共鸣）",
+  "InternalName": "Resonance",
+  "Author": "Resonance",
+  "AssemblyVersion": "0.1.46.0",
+  "DalamudApiLevel": 15,
+  "ApplicableVersion": "any",
+  "Punchline": "查看角色的动作替换，按好友分享动作。",
+  "Description": "使用 /resonance 或 /reson 打开。好友配对与五类控制权限；发言控制在本机运行，无需配对或连接服务器。监听开关按档案保存；可逐位好友选择是否显示替换动作的 Mod 名称。"
+}

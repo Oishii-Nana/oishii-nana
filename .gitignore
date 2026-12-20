@@ -1,0 +1,14 @@
+/projects/Preview/
+**/bin/
+**/obj/
+**/node_modules/
+*.db
+*.db-*
+*.sqlite*
+*.bak*
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.pfx

@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共鸣 · 管理后台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#13121c;color:#efedf7;font:15px/1.6 "Microsoft YaHei",sans-serif}main{max-width:1040px;margin:auto;padding:5vh 24px}header,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:24px}h2{font-size:16px;margin:0 0 14px}small,label,footer{color:#bcb6d0}section,article{border:1px solid #393649;background:#201e2d;padding:20px;border-radius:12px;margin-bottom:16px}#login{max-width:420px;margin:12vh auto}input,button{font:inherit;background:#151420;color:inherit;border:1px solid #534969;padding:8px 14px;border-radius:7px}button{cursor:pointer;background:#6948b8;border-color:#9069ed}button:hover{filter:brightness(1.2)}button:disabled{opacity:.45}#logout,#reload{background:transparent}#ban{background:#992e4b;border-color:#ca5276}#metrics,.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}article{margin:0}strong{display:block;font-size:25px;font-variant-numeric:tabular-nums}article:first-child strong{color:#bca3ff}#metrics{margin:18px 0}#msg{color:#ffbaab}#history,#errors{max-height:300px;overflow:auto;white-space:pre-wrap;font-size:13px}#result{margin-top:14px}#login input{width:100%;margin:12px 0}footer{font-size:13px}[hidden]{display:none!important}
+</style>
+<main><header><h1>共鸣 <small> / 管理后台</small></h1><div id="tools" hidden><small id="time"></small>　<button id="reload">刷新</button> <button id="logout">退出</button></div></header>
+<p id="msg" role="status"></p>
+<section id="login"><h2>管理员登录</h2><label for="key">输入本次管理控制台生成的独立口令</label><input type="password" id="key" autocomplete="off" maxlength="64"><button id="enter">登录</button></section>
+<div id="desk" hidden><div id="metrics"></div>
+<section><h2>用户管理</h2><div class="row"><input id="uid" placeholder="12 位共鸣 UID" maxlength="12" aria-label="共鸣 UID"><button id="find">查询</button></div><div class="row" id="result" hidden><span id="info"></span><button id="ban"></button></div></section>
+<div class="columns"><section><h2>异常记录 · 本次运行</h2><div id="errors"></div></section><section><h2>管理操作 · 最近 30 条</h2><div id="history"></div></section></div>
+<footer>每 30 秒刷新。按 UID 统计，最近 12 秒有心跳视为在线。今日按北京时间计算。历史峰值、活跃和指令从启用统计开始记录；执行回执表示已开始，不代表全部完成。CPU 按单核计算。</footer></div></main><script src="/admin45.js"></script></html>

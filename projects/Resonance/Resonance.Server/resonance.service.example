@@ -1,0 +1,16 @@
+[Unit]
+Description=Resonance pairing
+After=network.target
+[Service]
+User=resonance
+WorkingDirectory=/opt/resonance
+StateDirectory=resonance
+Environment=RESONANCE_DB=/var/lib/resonance/Resonance.db
+ExecStart=/usr/bin/node /opt/resonance/server.mjs
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+UMask=0077
+[Install]
+WantedBy=multi-user.target

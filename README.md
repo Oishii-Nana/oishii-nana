@@ -1,0 +1,33 @@
+# Oishii Nana · Dalamud 插件
+
+[插件主页](https://oishii-nana.github.io/oishii-nana/) · [安装清单](https://oishii-nana.github.io/oishii-nana/repo.json) · [反馈问题](https://github.com/Oishii-Nana/oishii-nana/issues)
+
+在 Dalamud 的自定义插件仓库设置中添加以下地址，保存后在插件安装器中搜索项目名：
+
+```text
+https://oishii-nana.github.io/oishii-nana/repo.json
+```
+
+## 动作与舞蹈
+
+| 项目 | 用途 | 开发资料 |
+| --- | --- | --- |
+| [共鸣 Resonance](projects/Resonance/) | 查看动作替换，按好友控制分享范围 | [客户端](projects/Resonance/Resonance.Client/) · [共享库](projects/Resonance/Resonance.Shared/) · [配对服务](projects/Resonance/Resonance.Server/) |
+| SoloDance 单人群舞 | 单人编排多人舞蹈，实验版 | [发布清单](docs/repo.json) |
+
+## 简中本地化 · 成人向
+
+| 项目 | 用途 | 对应版本源码 |
+| --- | --- | --- |
+| [Entwine](https://github.com/Kyuwu/Entwine) | 角色接触与互动反馈 | [1.6.2.0](docs/OishiiNanaEntwine-1.6.2.0-zh5-source.zip) · [维护工具](tools/entwine/) |
+| Slappy & Grabby | 抓握、牵手与好友同步 | [0.1.1519.0](docs/OishiiNanaSlappy-0.1.1519.0-zh4-source.zip) |
+| [Oathbound](https://github.com/RaylaPetal/Oathbound) | 双方自愿的角色互动与装扮 | [0.3.7.1](docs/OishiiNanaOathbound-0.3.7.1-zh4-source.zip) |
+| Corruption | 附近玩家动作互动与进度 | [0.4.1.0](docs/OishiiNanaCorruption-0.4.1.0-zh3-source.zip) |
+
+安装版本以 [repo.json](docs/repo.json) 为准。上表的源码包对应指定版本，不是插件安装包。各项目分别遵循自己的授权条款。
+
+## 维护约定
+
+- 新增源码放在 `projects/<项目名>/`，维护脚本放在 `tools/<项目名>/`。
+- `docs/` 用于 GitHub Pages 分发。保留已发布文件的路径，避免旧客户端更新失败。
+- 反馈时请附项目名、版本、复现步骤和预期结果。请勿上传完整配置、配对凭据或玩家隐私数据。

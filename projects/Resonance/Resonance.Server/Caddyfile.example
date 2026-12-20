@@ -1,0 +1,13 @@
+pair.example.org {
+    @pair {
+        path /v1/pair
+        method POST
+        remote_ip 192.0.2.1/32
+    }
+    handle @pair {
+        reverse_proxy 127.0.0.1:17891
+    }
+    handle {
+        respond 403
+    }
+}
