@@ -167,17 +167,17 @@
     "Name": "Resonance（共鸣）",
     "InternalName": "Resonance",
     "Author": "Resonance",
-    "Description": "使用 /resonance 或 /reson 打开。好友配对与五类控制权限；发言控制在本机运行，无需配对或连接服务器。首次使用请确认范围并开启监听。",
-    "AssemblyVersion": "0.1.42.0",
+    "Description": "使用 /resonance 或 /reson 打开。好友配对与五类控制权限；发言控制在本机运行，无需配对或连接服务器。监听开关按档案保存；可逐位好友选择是否显示替换动作的 Mod 名称。",
+    "AssemblyVersion": "0.1.44.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797743006,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.42.0-9c718bbefb18a94a74cac90c37ee712281b6ec3adbdbd39be1602a813eef97e3.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.42.0-9c718bbefb18a94a74cac90c37ee712281b6ec3adbdbd39be1602a813eef97e3.zip",
+    "LastUpdate": 1797745250,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.44.0-4167d0d5eb3fc449d894e2b4aaf0278572a7b2c691241dc782e1a40346552396.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.44.0-4167d0d5eb3fc449d894e2b4aaf0278572a7b2c691241dc782e1a40346552396.zip",
     "Punchline": "查看角色的动作替换，按好友分享动作。",
-    "Changelog": "组合步骤和转义分类统一为 gla、c+，兼容旧组合和口令。发言控制已改为本地监听，首次升级请检查范围并开启监听，所选类别包括未共享项目。",
+    "Changelog": "新旧配对默认向未暂停好友共享角色名和原始服，可逐人关闭，不覆盖手写备注。Mod 名默认隐藏。记住发言监听开关，增加跨版本提示。好友 gla 左键完整、右键仅装备；c+ 改为一次切换，多角色档案可能影响其他绑定角色。",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-icon.png"
   }
 ]
