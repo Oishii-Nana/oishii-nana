@@ -177,7 +177,7 @@
     "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.48.0-a7038e151aed5b31b0f45c52b7cbeb62dfa702ada048d655cae9095665b1d6f5.zip",
     "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.48.0-a7038e151aed5b31b0f45c52b7cbeb62dfa702ada048d655cae9095665b1d6f5.zip",
     "Punchline": "查看角色的动作替换，按好友分享动作。",
-    "Changelog": "转义指令的名称与触发词合并为「指令名称」，分类改为「转义类型」。新配对好友默认关闭「需要我确认」，已有好友设置不变。",
+    "Changelog": "发言控制支持带空格或连写，动作、转义指令、gla、c+ 和组合均可使用。精简「仅同地图可控制」开关文字。",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-icon.png"
   }
 ]
