@@ -168,16 +168,16 @@
     "InternalName": "Resonance",
     "Author": "Resonance",
     "Description": "使用 /resonance 或 /reson 打开。好友配对与五类控制权限；发言控制在本机运行，无需配对或连接服务器。监听开关按档案保存；可逐位好友选择是否显示替换动作的 Mod 名称。",
-    "AssemblyVersion": "0.1.48.0",
+    "AssemblyVersion": "0.1.50.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797764761,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.48.0-a7038e151aed5b31b0f45c52b7cbeb62dfa702ada048d655cae9095665b1d6f5.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.48.0-a7038e151aed5b31b0f45c52b7cbeb62dfa702ada048d655cae9095665b1d6f5.zip",
+    "LastUpdate": 1797769688,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.50.0-aa548d050a23f0982c6d2e0da9e68417a0ed7e27b1598f4afeea95f469596a5c.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.50.0-aa548d050a23f0982c6d2e0da9e68417a0ed7e27b1598f4afeea95f469596a5c.zip",
     "Punchline": "查看角色的动作替换，按好友分享动作。",
-    "Changelog": "发言控制支持带空格或连写，动作、转义指令、gla、c+ 和组合均可使用。精简「仅同地图可控制」开关文字。",
+    "Changelog": "配对后主动刷新，自动补全游戏 ID 备注并保留手写备注。新增好友同步状态提示。逐人允许地图核验默认关闭，需配对服务升级后可用。",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-icon.png"
   }
 ]
