@@ -167,17 +167,17 @@
     "Name": "Resonance（共鸣）",
     "InternalName": "Resonance",
     "Author": "Resonance",
-    "Description": "使用 /resonance 或 /reson 打开。好友配对与五类控制权限；频道监听默认启用私聊范围，可在发言控制中配置白名单和频道。",
-    "AssemblyVersion": "0.1.40.0",
+    "Description": "使用 /resonance 或 /reson 打开。好友配对与五类控制权限；发言控制在本机运行，无需配对或连接服务器。首次使用请确认范围并开启监听。",
+    "AssemblyVersion": "0.1.41.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797741747,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.40.0-986281d8f63e3a8cdb364bda50f552f03f65fadc0d10a3cbbef7f25fc8d14fd1.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.40.0-986281d8f63e3a8cdb364bda50f552f03f65fadc0d10a3cbbef7f25fc8d14fd1.zip",
+    "LastUpdate": 1797742746,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.41.0-665c92b2a14b04bdbb229cccf33a9ef43f3d915b78bbcfd0a753c9ce05b45231.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.41.0-665c92b2a14b04bdbb229cccf33a9ef43f3d915b78bbcfd0a753c9ce05b45231.zip",
     "Punchline": "查看角色的动作替换，按好友分享动作。",
-    "Changelog": "好友状态与动作目录分开同步，减少重复传输。大目录自动压缩，无在线好友时降低后台请求频率。保留原有授权及设置。",
+    "Changelog": "发言控制改为本地监听，无需配对或连接共鸣服务器。升级后请重新开启监听，所选类别包含未共享项目。优化好友指挥状态提示。",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-icon.png"
   }
 ]
