@@ -19,9 +19,9 @@ https://oishii-nana.github.io/oishii-nana/repo.json
 
 | 项目 | 用途 | 对应版本源码 |
 | --- | --- | --- |
-| [Entwine](https://github.com/Kyuwu/Entwine) | 角色接触与互动反馈 | [1.6.2.0](docs/OishiiNanaEntwine-1.6.2.0-zh5-source.zip) · [维护工具](tools/entwine/) |
-| Slappy & Grabby | 抓握、牵手与好友同步 | [0.1.1519.0](docs/OishiiNanaSlappy-0.1.1519.0-zh4-source.zip) |
-| [Oathbound](https://github.com/RaylaPetal/Oathbound) | 双方自愿的角色互动与装扮 | [0.3.7.1](docs/OishiiNanaOathbound-0.3.7.1-zh4-source.zip) |
+| [Entwine](https://github.com/Kyuwu/Entwine) | 角色接触与互动反馈 | [1.7.0.0](docs/OishiiNanaEntwine-1.7.0.0-zh5-source.zip) · [维护工具](tools/entwine/) |
+| Slappy & Grabby | 抓握、牵手与好友同步 | [0.1.1660.0](docs/OishiiNanaSlappy-0.1.1660.0-zh4-source.zip) |
+| [Oathbound](https://github.com/RaylaPetal/Oathbound) | 双方自愿的角色互动与装扮 | [0.3.8.1](docs/OishiiNanaOathbound-0.3.8.1-zh4-source.zip) |
 | Corruption | 附近玩家动作互动与进度 | [0.4.1.0](docs/OishiiNanaCorruption-0.4.1.0-zh3-source.zip) |
 
 安装版本以 [repo.json](docs/repo.json) 为准。上表的源码包对应指定版本，不是插件安装包。各项目分别遵循自己的授权条款。
