@@ -179,5 +179,33 @@
     "Punchline": "查看角色的动作替换，按好友分享动作。",
     "Changelog": "新增 14 步新手教程，可用模拟好友练习配对和动作，右上角问号可重看。优化小窗和缩放下的高亮与提示位置。调整动作目标：普通动作跟随接收者当前选中的目标，好友和频道发来的外观、体型指令仍作用于接收者本人。",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/Resonance-0.1.37.0-icon.png"
+  },
+  {
+    "Author": "Foxxy (goosemasseuse)",
+    "Name": "Stripher · 简中（Oishii Nana）",
+    "InternalName": "OishiiNanaStripher",
+    "AssemblyVersion": "0.6.0.0",
+    "Description": "根据你设定的同意策略，在受到伤害、收到情感动作或交易金币时，逐步脱下、更换、染色或穿回装备。支持表演计时、死亡掷骰、脱衣轮盘、称号和互动反应。仅更改 Glamourer 外观，不影响实际装备。同步插件可能让其他玩家看到变化。\n\n需要 Glamourer。可选 Penumbra、Honorific 和 Moodles。请先停用原版 Stripher，两个版本不能同时启用。简中版使用独立配置。输入 /stripher 打开设置，/stripher panic 紧急穿回并暂停。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Oishii-Nana/oishii-nana",
+    "Tags": [
+      "glamourer",
+      "roleplay",
+      "appearance",
+      "简中",
+      "汉化",
+      "Oishii Nana"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "按战斗伤害、情感动作、金币交易或骰局结果，分阶段切换 Glamourer 穿搭。",
+    "AcceptsFeedback": false,
+    "IconUrl": "https://raw.githubusercontent.com/goosemasseuse/stripher/main/images/icon.png",
+    "LastUpdate": 1797865770,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaStripher-0.6.0.0-f0b712c04f63e64d3904db757659bb898ff68f4426e95e60cd4b23decc11fb6f.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaStripher-0.6.0.0-f0b712c04f63e64d3904db757659bb898ff68f4426e95e60cd4b23decc11fb6f.zip"
   }
 ]
