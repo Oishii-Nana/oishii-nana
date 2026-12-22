@@ -84,8 +84,9 @@ async function start(){
      const a=document.createElement('article'),b=document.createElement('b'),v=document.createElement('span'),p=document.createElement('p');
      b.textContent=m.Name;v.textContent='v'+m.AssemblyVersion+' · API '+m.DalamudApiLevel;
      p.textContent=m.Punchline||m.Description;a.append(b,v,p);
-     const source=/^OishiiNana(Slappy|Entwine|Oathbound|Corruption|Stripher)$/.test(m.InternalName) && /^\d+(\.\d+){2,3}$/.test(m.AssemblyVersion) ? ['./'+m.InternalName+'-'+m.AssemblyVersion+(m.InternalName==='OishiiNanaStripher'?'-zh1-source.zip':m.InternalName==='OishiiNanaCorruption'?'-zh3-source.zip':m.InternalName==='OishiiNanaEntwine'?'-zh5-source.zip':'-zh4-source.zip')] : null;
+     const source=/^OishiiNana(Slappy|Entwine|Oathbound|Corruption|Stripher|Cummy)$/.test(m.InternalName) && /^\d+(\.\d+){2,3}$/.test(m.AssemblyVersion) ? ['./'+m.InternalName+'-'+m.AssemblyVersion+(['OishiiNanaStripher','OishiiNanaCummy'].includes(m.InternalName)?'-zh1-source.zip':m.InternalName==='OishiiNanaCorruption'?'-zh3-source.zip':m.InternalName==='OishiiNanaEntwine'?'-zh5-source.zip':'-zh4-source.zip')] : null;
      if(source){const l=document.createElement('a');l.href=source[0];l.textContent='源码、汉化词条与许可 ↗';a.append(l)}
+     if(source && m.InternalName==='OishiiNanaCummy'){const l=document.createElement('a');l.href='./'+m.InternalName+'-'+m.AssemblyVersion+'-mod-assets.zip';l.textContent='Mod 资源备份（安装包已含，无需另装） ↗';a.append(document.createElement('br'),l)}
      return a});
    list.replaceChildren(...cards);copy.disabled=false;
  }catch{note('清单读取失败，请稍后刷新。');info.textContent='暂时无法验证仓库地址。'}

@@ -207,5 +207,35 @@
     "LastUpdate": 1797865770,
     "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaStripher-0.6.0.0-f0b712c04f63e64d3904db757659bb898ff68f4426e95e60cd4b23decc11fb6f.zip",
     "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaStripher-0.6.0.0-f0b712c04f63e64d3904db757659bb898ff68f4426e95e60cd4b23decc11fb6f.zip"
+  },
+  {
+    "Author": "Rayla Petal",
+    "Name": "Cummy · 简中（Oishii Nana）",
+    "InternalName": "OishiiNanaCummy",
+    "AssemblyVersion": "2.7.3.1",
+    "Description": "仅限成年人。需要 Penumbra，身体叠层需要 Bibo。已包含原版贴图、滴落特效及戒指模型，进入游戏后自动生成 Cummy 模组。滴落特效需要 IVCS 骨骼，建议启用 Glamourer。同步插件可能将效果展示给其他人。\n请先停用原版 Cummy。简中版使用独立配置，但与原版共用 Penumbra 模组，不能同时启用。输入 /cummy 打开主窗口，/cummy settings 打开设置。",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Oishii-Nana/oishii-nana",
+    "Tags": [
+      "nsfw",
+      "penumbra",
+      "overlay",
+      "bibo",
+      "简中",
+      "汉化",
+      "Oishii Nana"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/cummy/main/Cummy/images/icon.png",
+    "Punchline": "18+｜与伴侣配对，叠加身体和面部效果，支持滴落与冲洗。",
+    "AcceptsFeedback": false,
+    "LastUpdate": 1797897963,
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCummy-2.7.3.1-c11ff820d88fb12b444218e74eec8f4e7b4bffbb530926da45aa57f1a39ca53a.zip",
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCummy-2.7.3.1-c11ff820d88fb12b444218e74eec8f4e7b4bffbb530926da45aa57f1a39ca53a.zip",
+    "Changelog": "简中首版：汉化设置、配对、快捷操作、部位、倒计时与通知。支持中文部位名。内含 49 张贴图、3 个特效和 1 个模型，插件自动创建 Penumbra 模组。"
   }
 ]
