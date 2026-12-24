@@ -237,5 +237,31 @@
     "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCummy-2.7.3.1-c11ff820d88fb12b444218e74eec8f4e7b4bffbb530926da45aa57f1a39ca53a.zip",
     "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCummy-2.7.3.1-c11ff820d88fb12b444218e74eec8f4e7b4bffbb530926da45aa57f1a39ca53a.zip",
     "Changelog": "简中首版：汉化设置、配对、快捷操作、部位、倒计时与通知。支持中文部位名。内含 49 张贴图、3 个特效和 1 个模型，插件自动创建 Penumbra 模组。"
+  },
+  {
+    "Author": "Luci_xiv",
+    "Name": "Plappy",
+    "InternalName": "Plappy",
+    "AssemblyVersion": "1.0.1.1",
+    "Description": "自动查找 Penumbra 模组中的多人动画，支持预览、收藏和分类。与搭档对齐位置，同步播放动画。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "animation",
+      "emote",
+      "partner",
+      "pair"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "多人动画库，支持与搭档同步播放动画。",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/wozaiha/Plappy",
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Plappy-1.0.1.1-9e70382393bd48ca3cce3006a9d85d1214b74da1a5a93139263e17f67896229e.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Plappy-1.0.1.1-9e70382393bd48ca3cce3006a9d85d1214b74da1a5a93139263e17f67896229e.zip",
+    "LastUpdate": 1798114449,
+    "Changelog": "wozaiha 简中版原包，界面、提示、通知和更新日志已汉化。输入 /plappy 打开。需要 Penumbra；多人同步要求双方安装 Slappy & Grabby 0.1.1874 或更高版本。"
   }
 ]
