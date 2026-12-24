@@ -243,8 +243,8 @@
     "Author": "Luci_xiv",
     "Name": "Plappy",
     "InternalName": "Plappy",
-    "AssemblyVersion": "1.0.1.1",
-    "Description": "自动查找 Penumbra 模组中的多人动画，支持预览、收藏和分类。与搭档对齐位置，同步播放动画。",
+    "AssemblyVersion": "1.0.1.2",
+    "Description": "自动查找 Penumbra 模组中的多人动画，按 Penumbra 文件夹自动分组，支持预览、收藏和自定义分类。与搭档对齐位置，同步播放动画。",
     "ApplicableVersion": "any",
     "Tags": [
       "animation",
@@ -260,9 +260,9 @@
     "Punchline": "多人动画库，支持与搭档同步播放动画。",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/wozaiha/Plappy",
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Plappy-1.0.1.1-9e70382393bd48ca3cce3006a9d85d1214b74da1a5a93139263e17f67896229e.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Plappy-1.0.1.1-9e70382393bd48ca3cce3006a9d85d1214b74da1a5a93139263e17f67896229e.zip",
-    "LastUpdate": 1798114449,
-    "Changelog": "wozaiha 简中版原包，界面、提示、通知和更新日志已汉化。输入 /plappy 打开。需要 Penumbra；多人同步要求双方安装 Slappy & Grabby 0.1.1874 或更高版本。"
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/Plappy-1.0.1.2-7548b1632fe6bfe98055e10de62afc2fd56791e893f467cc4eab2cb41c1ea05d.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/Plappy-1.0.1.2-7548b1632fe6bfe98055e10de62afc2fd56791e893f467cc4eab2cb41c1ea05d.zip",
+    "LastUpdate": 1798116132,
+    "Changelog": "Oishii Nana 简中修改版：按 Penumbra 模组文件夹自动分组，支持多级目录和父级汇总，保留自定义分类。移动文件夹后，重新打开 /plappy 或点击刷新即可同步。多人同步要求双方安装 Slappy & Grabby 0.1.1874 或更高版本。"
   }
 ]
