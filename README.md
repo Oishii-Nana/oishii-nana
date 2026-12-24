@@ -21,7 +21,7 @@ https://oishii-nana.github.io/oishii-nana/repo.json
 | --- | --- | --- |
 | [Entwine](https://github.com/Kyuwu/Entwine) | 角色接触与互动反馈 | [1.7.0.1](docs/OishiiNanaEntwine-1.7.0.1-zh5-source.zip) · [维护工具](tools/entwine/) |
 | Plappy | 多人动画库，输入 /plappy 打开。需 Penumbra；多人同步要求双方的 Slappy & Grabby ≥ 0.1.1874 | [1.0.1.1 简中源码](docs/Plappy-1.0.1.1-source.zip) · [汉化仓库](https://github.com/wozaiha/Plappy) |
-| Slappy & Grabby | 抓握、牵手与好友同步 | [0.1.1824.0](docs/OishiiNanaSlappy-0.1.1824.0-zh4-source.zip) |
+| Slappy & Grabby | 抓握、牵手与好友同步；支持 Plappy 多人动画和独立邀请权限 | [0.1.1885.0](docs/OishiiNanaSlappy-0.1.1885.0-zh4-source.zip) |
 | [Stripher](https://github.com/goosemasseuse/stripher) | 按伤害、动作、交易或骰局分阶段更换穿搭 | [0.6.0.0](docs/OishiiNanaStripher-0.6.0.0-zh1-source.zip) |
 | [Cummy](https://github.com/RaylaPetal/cummy) | 18+ · 身体与面部叠层，已内置 [Mod 资源](docs/OishiiNanaCummy-2.7.3.1-mod-assets.zip)，无需另装 | [2.7.3.1](docs/OishiiNanaCummy-2.7.3.1-zh1-source.zip) |
 | [Oathbound](https://github.com/RaylaPetal/Oathbound) | 双方自愿的角色互动与装扮 | [0.3.8.1](docs/OishiiNanaOathbound-0.3.8.1-zh4-source.zip) |
