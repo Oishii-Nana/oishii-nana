@@ -3,13 +3,13 @@
     "Name": "Customize+++",
     "InternalName": "OishiiNanaCustomizeTriple",
     "Author": "Luci、Risa 及贡献者 · Oishii Nana 中文整合",
-    "Description": "经典和增强模式共用模板预设与角色配置。支持全身骨骼图、角色骨点、镜像编辑、撤销和中英文骨骼搜索。输入 /c+++ 打开，右上角齿轮进入设置。依赖 Customize+，请先启用本体并停用旧版 Customize++，不要同时运行两个增强版。",
+    "Description": "经典和增强模式共用模板预设与角色配置。支持全身骨骼图、角色骨点、镜像编辑、撤销和中英文骨骼搜索。输入 /c+++ 打开。",
     "AssemblyVersion": "1.0.0.5",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "Punchline": "角色骨骼编辑器，经典与增强界面一键切换。需启用 Customize+，停用旧版 Customize++。",
+    "Punchline": "角色骨骼编辑器，经典与增强界面一键切换。",
     "Tags": [
       "Customize+++",
       "CustomizePlusPlus",
@@ -27,9 +27,9 @@
     "RepoUrl": "https://github.com/oishii-nana/oishii-nana",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/CustomizeTriple-black-v1.png",
     "Changelog": "将绿色主题、骨点和选中标记改为白色。移除旧版快捷命令和旧版说明，仅保留 Customize+++ 的新入口。",
-    "LastUpdate": 1798277431,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.5-7aed868fa566fa6c819e12de35e827ba6c116f6f5dd2ca298d0ac5ee6f64c067.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.5-7aed868fa566fa6c819e12de35e827ba6c116f6f5dd2ca298d0ac5ee6f64c067.zip"
+    "LastUpdate": 1798277488,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.5-039cd1021fed8f3370e280398aba73a26adcfd56294299462a10671d37664210.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.5-039cd1021fed8f3370e280398aba73a26adcfd56294299462a10671d37664210.zip"
   },
   {
     "Name": "Entwine · 简中（Oishii Nana）",
