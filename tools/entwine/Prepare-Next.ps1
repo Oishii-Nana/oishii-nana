@@ -9,12 +9,15 @@ $version=$m[0].AssemblyVersion
 $archive=Join-Path $docs "OishiiNanaEntwine-$version-zh5-source.zip"
 $zip=[IO.Compression.ZipFile]::OpenRead($archive)
 try {
- foreach($e in $zip.Entries){if($e.FullName -match '[:/\\]' -or $e.Name -in '.','..'){throw 'Unexpected source path'}}
+ foreach($e in $zip.Entries){
+  # Localized search and changelog overrides are the only permitted nested files.
+  if($e.FullName -cnotmatch '^(?:[A-Za-z0-9_.-]+|zh/(?:Search\.cs|SearchIndex\.cs|changelog\.json)?)$' -or $e.Name -in '.','..'){throw "Unexpected source path: $($e.FullName)"}
+ }
  foreach($required in 'Build.ps1','build.json','HeelLink.cs','HeelPanel.txt','SharedPresets.cs','Test-Heel.ps1','HeelTests.cs','Entwine.tsv','Original.zip','Upstream.zip'){
   if(!($zip.GetEntry($required).Length -gt 0)){throw "Missing: $required"}
  }
 }finally{$zip.Dispose()}
-[IO.Compression.ZipFile]::ExtractToDirectory($archive,[IO.Path]::GetFullPath($Destination))
+[IO.Compression.ZipFile]::ExtractToDirectory($archive,$ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Destination))
 $build=Get-Content "$Destination/Build.ps1" -Raw
 foreach($marker in 'Test-Heel.ps1','HeelLink.cs','HeelPanel.txt','companion.Heels.Tick','companion.Heels.Release','NanaPresets.Open','NanaPresets.Save','Aone'){
  if(!$build.Contains($marker)){throw "Do not publish: missing integration point $marker"}

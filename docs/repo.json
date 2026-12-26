@@ -4,14 +4,14 @@
     "InternalName": "OishiiNanaEntwine",
     "Author": "Choco",
     "Description": "支持牵手、抚摸、拥抱、同伴互动和好友配对。成人部位（18+）和亲密模式默认关闭，需手动开启。开启配对前，任何数据都不会传出你的电脑。",
-    "AssemblyVersion": "1.7.0.1",
+    "AssemblyVersion": "1.9.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797923951,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaEntwine-1.7.0.1-2242007fdb9bfa1a6936add735c004d854aa49292cbc971eb05a3a8dc0165ec3.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaEntwine-1.7.0.1-2242007fdb9bfa1a6936add735c004d854aa49292cbc971eb05a3a8dc0165ec3.zip",
+    "LastUpdate": 1798262180,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaEntwine-1.9.0.0-def297d08216afafba4fd502f8cf574d20c18f60d382aa02e08c6d8b5f596329.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaEntwine-1.9.0.0-def297d08216afafba4fd502f8cf574d20c18f60d382aa02e08c6d8b5f596329.zip",
     "Punchline": "让角色彼此接触：牵手、拥抱，以及支持插入和互动反馈的成人部位（18+）。",
     "Tags": [
       "gpose",
@@ -32,21 +32,22 @@
     "LoadPriority": 0,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/Kyuwu/Entwine",
-    "IconUrl": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/Entwine/images/icon.png"
+    "IconUrl": "https://raw.githubusercontent.com/Kyuwu/Entwine/main/Entwine/images/icon.png",
+    "Changelog": "同步 1.9.0.0，补译动画、漂浮伙伴、触碰物体与位置调整。保留 Heel 2、单词搭档名、双语搜索与共享预设。"
   },
   {
     "Name": "Slappy & Grabby · 简中（Oishii Nana）",
     "InternalName": "OishiiNanaSlappy",
     "Author": "CandyApple",
     "Description": "仅限 18 岁以上用户。\n支持 Plappy 多人动画同步。双方安装 Plappy 并完成配对后，可在「同意设置」中管理动画邀请。\n\n按住抓握键（Alt）并点击角色身体：轻点一下即可拍打，按住不放则会抓住并拉动。你的角色会伸出手，松开后，被拉动的部位会晃动回弹。\n\n- 双侧抓握（Ctrl）：同时抓住两侧臀部或双乳。\n- 锁定抓握（L）：松开鼠标后，双手仍会保持抓握。\n- 上下镜像（.）：双侧抓握时，一侧向上移动，另一侧向下移动。\n- 牵起对方的手走动，对方就会跟着你走，NPC 也可以。\n- 牵引（/slappy leash）：可对 NPC、自己的宠物或同意的配对好友使用牵引绳、链条、伸缩绳、手铐等。\n\n同步：使用同步码与好友配对，即可互相看到抓握和牵引动作。牵手时，双方会一起走动，后移动的人带路。牵手或牵引前，系统会先征求配对好友的同意，除非对方已选择始终允许。\n\n设置：/slappy",
-    "AssemblyVersion": "0.1.1885.0",
+    "AssemblyVersion": "0.1.1933.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798115655,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.1.1885.0-46f437e8f49c818181cd3107f0309d91f35910b5f7ef8eefcea01e88c81d78a1.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.1.1885.0-46f437e8f49c818181cd3107f0309d91f35910b5f7ef8eefcea01e88c81d78a1.zip",
+    "LastUpdate": 1798262180,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.1.1933.0-aefa78f2063748aa362001d045e60db52cc2e387cff9b9f5c6c4bca799dc0a1d.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.1.1933.0-aefa78f2063748aa362001d045e60db52cc2e387cff9b9f5c6c4bca799dc0a1d.zip",
     "Punchline": "亲手抓握、拍打、牵手或牵引角色，并与配对好友同步（18+）",
     "Tags": [
       "physics",
@@ -67,21 +68,21 @@
     "LoadPriority": 0,
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/CandyAppleUwU/SlappyGrabby/main/images/icon.png",
-    "Changelog": "适配 Plappy 1.0.1.1 多人动画同步，新增动画邀请、单独权限和同步状态的简中提示；补译快捷栏、道具、饮品和插件依赖界面。保留原有预设，动画邀请默认询问。"
+    "Changelog": "同步 0.1.1933，补译姓名状态、Honorific 统计头衔、道具互动和饮品效果。保留共享预设、Plappy 多人动画同步及独立邀请权限。"
   },
   {
     "Name": "Oathbound · 简中（Oishii Nana）",
     "InternalName": "OishiiNanaOathbound",
     "Author": "Rayla Petal",
     "Description": "一款基于双方自愿的项圈控制插件。配对玩家之间的指令经过端到端加密，通过 Oathbound 的 Cloudflare 中继服务传输，不会通过游戏聊天发送。中继服务还负责配对和加密的目录同步，游戏内操作则在服从者的客户端本地执行。",
-    "AssemblyVersion": "0.3.8.1",
+    "AssemblyVersion": "0.3.8.3",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797861123,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.8.1-41b21d541c9ba96051aed4927ca39a657071ec550d6aac2ef0fe90b974529c4c.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.8.1-41b21d541c9ba96051aed4927ca39a657071ec550d6aac2ef0fe90b974529c4c.zip",
+    "LastUpdate": 1798262180,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.8.3-bb04829291423af5401ed6b5e2ea82792fe36d1c88403b13de63ade35b580763.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.8.3-bb04829291423af5401ed6b5e2ea82792fe36d1c88403b13de63ade35b580763.zip",
     "Punchline": "基于双方自愿的主人与服从者互动：服装、称号、动作和牵引。",
     "Tags": [
       "roleplay",
@@ -100,7 +101,8 @@
     "LoadPriority": 0,
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/RaylaPetal/Oathbound",
-    "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/Oathbound/master/Oathbound.Plugin/images/icon.png"
+    "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/Oathbound/master/Oathbound.Plugin/images/icon.png",
+    "Changelog": "同步 0.3.8.3，补译传送后的 Moodles 状态恢复、配对提示、规则与牵引消息。保留共享预设和原版冲突检查。"
   },
   {
     "Author": "Rayla Petal",
