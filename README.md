@@ -10,7 +10,7 @@ https://oishii-nana.github.io/oishii-nana/repo.json
 
 ## 角色外观
 
-**Customize+++** · 输入 `/c+++`，在经典和增强界面间切换。共用 Customize+ 的模板与角色配置，支持全身骨骼图、镜像编辑和中英文搜索。请保留 Customize+，先停用旧版 Customize++。 [1.0.0.2 源码与许可](docs/OishiiNanaCustomizeTriple-1.0.0.2-source.zip) · [上游](https://github.com/link-0402/CustomizePlusPlus)
+**Customize+++** · 输入 `/c+++`，在经典和增强界面间切换。共用 Customize+ 的模板与角色配置，支持全身骨骼图、镜像编辑和中英文搜索。请保留 Customize+，先停用旧版 Customize++。 [1.0.0.3 源码与许可](docs/OishiiNanaCustomizeTriple-1.0.0.3-source.zip) · [上游](https://github.com/link-0402/CustomizePlusPlus)
 
 ## 动作与舞蹈
 

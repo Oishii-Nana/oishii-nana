@@ -4,7 +4,7 @@
     "InternalName": "OishiiNanaCustomizeTriple",
     "Author": "Luci、Risa 及贡献者 · Oishii Nana 中文整合",
     "Description": "经典和增强模式共用模板预设与角色配置。支持全身骨骼图、角色骨点、镜像编辑、撤销和中英文骨骼搜索。输入 /c+++ 打开，右上角齿轮进入设置。依赖 Customize+，请先启用本体并停用旧版 Customize++，不要同时运行两个增强版。",
-    "AssemblyVersion": "1.0.0.2",
+    "AssemblyVersion": "1.0.0.3",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
@@ -27,9 +27,9 @@
     "RepoUrl": "https://github.com/oishii-nana/oishii-nana",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/CustomizeTriple-black-v1.png",
     "Changelog": "将绿色主题、骨点和选中标记改为白色。移除顶部粗亮条，改用圆角细边与浅色分隔线。",
-    "LastUpdate": 1798276027,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.2-518e1fed59d8752bebae6d42516f9215020b3848943987aeee06f16fe73dbfb3.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.2-518e1fed59d8752bebae6d42516f9215020b3848943987aeee06f16fe73dbfb3.zip"
+    "LastUpdate": 1798276724,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.3-1c66d411a30a3fc46c860f3431df4552b25706396f5524736e64ce26fc325aa0.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.3-1c66d411a30a3fc46c860f3431df4552b25706396f5524736e64ce26fc325aa0.zip"
   },
   {
     "Name": "Entwine · 简中（Oishii Nana）",
@@ -299,4 +299,4 @@
     "LastUpdate": 1798117167,
     "Changelog": "动画详情新增「排除该 Mod」，整包移出动画库，空分组自动隐藏，可从「其他动画」下方的「已排除」还原。GPose 设置新增「Pen 合集」，仅对下次生成的搭档应用所选合集的角色外观文件，不修改本人合集或替换 Plappy 动画。"
   }
-]
+]\n
