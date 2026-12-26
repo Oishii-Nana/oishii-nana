@@ -4,7 +4,7 @@
     "InternalName": "OishiiNanaCustomizeTriple",
     "Author": "Luci、Risa 及贡献者 · Oishii Nana 中文整合",
     "Description": "经典和增强模式共用模板预设与角色配置。支持全身骨骼图、角色骨点、镜像编辑、撤销和中英文骨骼搜索。输入 /c+++ 打开。",
-    "AssemblyVersion": "1.0.0.6",
+    "AssemblyVersion": "1.0.0.7",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
@@ -26,10 +26,10 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/oishii-nana/oishii-nana",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/CustomizeTriple-black-v1.png",
-    "Changelog": "将绿色主题、骨点和选中标记改为白色。骨骼地图和头发骨骼地图的当前骨骼扩展圈恢复为原 Customize++ 绿色。",
-    "LastUpdate": 1798278270,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.6-b2a2a84f754d1d85bc97d60584b57b3992aea8c5945da83fd1c80a30332d34cc.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.6-b2a2a84f754d1d85bc97d60584b57b3992aea8c5945da83fd1c80a30332d34cc.zip"
+    "Changelog": "修复国服中文角色名导致增强版一直等待角色骨架的问题。优先选取可见模型，读取异常后自动重试，并显示具体等待原因。",
+    "LastUpdate": 1798306599,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.7-3c1726aca79f794233545b43d73e82e8f4b5b52dc9dbb4be136e771c132c2a9a.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.7-3c1726aca79f794233545b43d73e82e8f4b5b52dc9dbb4be136e771c132c2a9a.zip"
   },
   {
     "Name": "Entwine · 简中（Oishii Nana）",
