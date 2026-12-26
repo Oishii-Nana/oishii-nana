@@ -26,10 +26,10 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/oishii-nana/oishii-nana",
     "IconUrl": "https://oishii-nana.github.io/oishii-nana/CustomizeTriple-black-v1.png",
-    "Changelog": "将绿色主题、骨点和选中标记改为白色。移除顶部粗亮条，改用圆角细边与浅色分隔线。",
-    "LastUpdate": 1798276724,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.3-1c66d411a30a3fc46c860f3431df4552b25706396f5524736e64ce26fc325aa0.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.3-1c66d411a30a3fc46c860f3431df4552b25706396f5524736e64ce26fc325aa0.zip"
+    "Changelog": "将绿色主题、骨点和选中标记改为白色。移除窗口外框与标题栏描边，仅保留圆角黑底。",
+    "LastUpdate": 1798276787,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.3-098d07d7a76a43a3073c9c284ae2669ef22745eacad60aab9ddbdd38e0aedb1c.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCustomizeTriple-1.0.0.3-098d07d7a76a43a3073c9c284ae2669ef22745eacad60aab9ddbdd38e0aedb1c.zip"
   },
   {
     "Name": "Entwine · 简中（Oishii Nana）",
@@ -299,4 +299,4 @@
     "LastUpdate": 1798117167,
     "Changelog": "动画详情新增「排除该 Mod」，整包移出动画库，空分组自动隐藏，可从「其他动画」下方的「已排除」还原。GPose 设置新增「Pen 合集」，仅对下次生成的搭档应用所选合集的角色外观文件，不修改本人合集或替换 Plappy 动画。"
   }
-]\n
+]
