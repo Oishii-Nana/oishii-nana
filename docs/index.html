@@ -84,8 +84,8 @@ async function start(){
      const a=document.createElement('article'),b=document.createElement('b'),v=document.createElement('span'),p=document.createElement('p');
      b.textContent=m.Name;v.textContent='v'+m.AssemblyVersion+' · API '+m.DalamudApiLevel;
      p.textContent=m.Punchline||m.Description;a.append(b,v,p);
-     const source=m.InternalName==='Plappy' ? ['./Plappy-'+m.AssemblyVersion+'-source.zip'] : /^OishiiNana(Slappy|Entwine|Oathbound|Corruption|Stripher|Cummy)$/.test(m.InternalName) && /^\d+(\.\d+){2,3}$/.test(m.AssemblyVersion) ? ['./'+m.InternalName+'-'+m.AssemblyVersion+(['OishiiNanaStripher','OishiiNanaCummy'].includes(m.InternalName)?'-zh1-source.zip':m.InternalName==='OishiiNanaCorruption'?'-zh3-source.zip':m.InternalName==='OishiiNanaEntwine'?'-zh5-source.zip':'-zh4-source.zip')] : null;
-     if(source){const l=document.createElement('a');l.href=source[0];l.textContent=m.InternalName==='Plappy'?'简中源码与许可 ↗':'源码、汉化词条与许可 ↗';a.append(l)}
+     const source=m.InternalName==='OishiiNanaCustomizeTriple' ? ['./OishiiNanaCustomizeTriple-1.0.0.1-source.zip'] : m.InternalName==='Plappy' ? ['./Plappy-'+m.AssemblyVersion+'-source.zip'] : /^OishiiNana(Slappy|Entwine|Oathbound|Corruption|Stripher|Cummy)$/.test(m.InternalName) && /^\d+(\.\d+){2,3}$/.test(m.AssemblyVersion) ? ['./'+m.InternalName+'-'+m.AssemblyVersion+(['OishiiNanaStripher','OishiiNanaCummy'].includes(m.InternalName)?'-zh1-source.zip':m.InternalName==='OishiiNanaCorruption'?'-zh3-source.zip':m.InternalName==='OishiiNanaEntwine'?'-zh5-source.zip':'-zh4-source.zip')] : null;
+     if(source){const l=document.createElement('a');l.href=source[0];l.textContent=['Plappy','OishiiNanaCustomizeTriple'].includes(m.InternalName)?'简中源码与许可 ↗':'源码、汉化词条与许可 ↗';a.append(l)}
      if(source && m.InternalName==='OishiiNanaCummy'){const l=document.createElement('a');l.href='./'+m.InternalName+'-'+m.AssemblyVersion+'-mod-assets.zip';l.textContent='Mod 资源备份（安装包已含，无需另装） ↗';a.append(document.createElement('br'),l)}
      return a});
    list.replaceChildren(...cards);copy.disabled=false;
