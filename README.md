@@ -10,7 +10,7 @@ https://oishii-nana.github.io/oishii-nana/repo.json
 
 ## 角色外观
 
-**Customize+++** · 输入 `/c+++`，在经典和增强界面间切换。共用 Customize+ 的模板与角色配置，支持全身骨骼图、镜像编辑和中英文搜索。请保留 Customize+，先停用旧版 Customize++。 [1.0.0.3 源码与许可](docs/OishiiNanaCustomizeTriple-1.0.0.3-source.zip) · [上游](https://github.com/link-0402/CustomizePlusPlus)
+**Customize+++** · 输入 `/c+++`，在经典和增强界面间切换。共用 Customize+ 的模板与角色配置，支持全身骨骼图、镜像编辑和中英文搜索。请保留 Customize+，先停用旧版 Customize++。 [1.0.0.7 源码与许可](docs/OishiiNanaCustomizeTriple-1.0.0.7-source.zip) · [上游](https://github.com/link-0402/CustomizePlusPlus)
 
 ## 动作与舞蹈
 
@@ -33,8 +33,10 @@ https://oishii-nana.github.io/oishii-nana/repo.json
 
 安装版本以 [repo.json](docs/repo.json) 为准。上表的源码包对应指定版本，不是插件安装包。各项目分别遵循自己的授权条款。
 
+[历史版本源码归档](archives/sources/README.md) · 历史源码压缩包保留原始内容，已移至 GitHub 仓库归档目录，不再随 Pages 分发。
+
 ## 维护约定
 
 - 新增源码放在 `projects/<项目名>/`，维护脚本放在 `tools/<项目名>/`。
-- `docs/` 用于 GitHub Pages 分发。保留已发布文件的路径，避免旧客户端更新失败。
+- `docs/` 用于 GitHub Pages 分发。保留已发布的插件安装包路径和订阅地址，避免旧客户端更新失败；最新版对应源码保留在 `docs/`，历史源码移至 `archives/sources/` 并更新归档索引。
 - 反馈时请附项目名、版本、复现步骤和预期结果。请勿上传完整配置、配对凭据或玩家隐私数据。
