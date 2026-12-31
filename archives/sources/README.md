@@ -51,5 +51,6 @@
 | [OishiiNanaSlappy-0.2.25.0-zh4-source.zip](./OishiiNanaSlappy-0.2.25.0-zh4-source.zip) | 101237096 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaSlappy-0.2.25.0-zh4-source.zip) |
 | [OishiiNanaSlappy-0.2.25.1-zh4-source.zip](./OishiiNanaSlappy-0.2.25.1-zh4-source.zip) | 101285898 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaSlappy-0.2.25.1-zh4-source.zip) |
 | [OishiiNanaSlappy-0.2.49.0-zh4-source.zip](./OishiiNanaSlappy-0.2.49.0-zh4-source.zip) | 91381816 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaSlappy-0.2.49.0-zh4-source.zip) |
+| [OishiiNanaSlappy-0.2.49.1-zh4-source.zip](./OishiiNanaSlappy-0.2.49.1-zh4-source.zip) | 91394365 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaSlappy-0.2.49.1-zh4-source.zip) |
 | [Plappy-1.0.1.1-source.zip](./Plappy-1.0.1.1-source.zip) | 316589 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/Plappy-1.0.1.1-source.zip) |
 | [Plappy-1.0.1.2-source.zip](./Plappy-1.0.1.2-source.zip) | 320177 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/Plappy-1.0.1.2-source.zip) |
