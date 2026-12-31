@@ -72,14 +72,14 @@
     "InternalName": "OishiiNanaSlappy",
     "Author": "CandyApple",
     "Description": "仅限 18 岁以上用户。\n支持 Plappy 多人动画同步。双方安装 Plappy 并完成配对后，可在「同意设置」中管理动画邀请。\n\n按住抓握键（Alt）并点击角色身体：轻点一下即可拍打，按住不放则会抓住并拉动。你的角色会伸出手，松开后，被拉动的部位会晃动回弹。\n\n- 双侧抓握（Ctrl）：同时抓住两侧臀部或双乳。\n- 锁定抓握（L）：松开鼠标后，双手仍会保持抓握。\n- 上下镜像（.）：双侧抓握时，一侧向上移动，另一侧向下移动。\n- 牵起对方的手走动，对方就会跟着你走，NPC 也可以。\n- 牵引（/slappy leash）：可对 NPC、自己的宠物或同意的配对好友使用牵引绳、链条、伸缩绳、手铐等。\n\n同步：使用同步码与好友配对，即可互相看到抓握和牵引动作。牵手时，双方会一起走动，后移动的人带路。牵手或牵引前，系统会先征求配对好友的同意，除非对方已选择始终允许。\n\n设置：/slappy",
-    "AssemblyVersion": "0.2.49.0",
+    "AssemblyVersion": "0.2.49.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798713134,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.49.0-5293fd35243bab3d5ca65e31a17b245fe3ac1752ee9ec6ba0887ce9c7c9fd16f.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.49.0-5293fd35243bab3d5ca65e31a17b245fe3ac1752ee9ec6ba0887ce9c7c9fd16f.zip",
+    "LastUpdate": 1798714905,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.49.1-e7f9f78ef5eebdb6f29c98ebe07c430ec17191d0c2ffea226719b751f516fd78.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.49.1-e7f9f78ef5eebdb6f29c98ebe07c430ec17191d0c2ffea226719b751f516fd78.zip",
     "Punchline": "亲手抓握、拍打、牵手或牵引角色，并与配对好友同步（18+）",
     "Tags": [
       "physics",
@@ -100,21 +100,21 @@
     "LoadPriority": 0,
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/CandyAppleUwU/SlappyGrabby/main/images/icon.png",
-    "Changelog": "同步 0.2.49.0，补译搭档控制、MCDF、DPS 双手与液体设置。保留中文搭档名、独立外观识别、牵引汉化、共享预设及 Plappy 联动。"
+    "Changelog": "补译角色扮演道具的 26 个分类、道具名、染色、互动、座位和下载提示，以及 DPS、穿门跟随与小游戏设置。篮球和排球归入「球类运动」。"
   },
   {
     "Name": "Oathbound · 简中（Oishii Nana）",
     "InternalName": "OishiiNanaOathbound",
     "Author": "Rayla Petal",
     "Description": "一款基于双方自愿的项圈控制插件。配对玩家之间的指令经过端到端加密，通过 Oathbound 的 Cloudflare 中继服务传输，不会通过游戏聊天发送。中继服务还负责配对和加密的目录同步，游戏内操作则在服从者的客户端本地执行。",
-    "AssemblyVersion": "0.3.9.0",
+    "AssemblyVersion": "0.3.9.1",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798713135,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.9.0-cbdb590599427d0e7b288093be9eabfc0fb599d3129498d2f6f46c6b8cc72089.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.9.0-cbdb590599427d0e7b288093be9eabfc0fb599d3129498d2f6f46c6b8cc72089.zip",
+    "LastUpdate": 1798714906,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.9.1-380dbfa952c7ed751d15b1f5ddd28b1437ee902740c69e205a9c9423dbf0dfcf.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaOathbound-0.3.9.1-380dbfa952c7ed751d15b1f5ddd28b1437ee902740c69e205a9c9423dbf0dfcf.zip",
     "Punchline": "基于双方自愿的主人与服从者互动：服装、称号、动作和牵引。",
     "Tags": [
       "roleplay",
@@ -134,13 +134,13 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/RaylaPetal/Oathbound",
     "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/Oathbound/master/Oathbound.Plugin/images/icon.png",
-    "Changelog": "同步 0.3.9.0，补译三维牵引绳、姿势和坐骑提示。保留共享预设与原版冲突检查。"
+    "Changelog": "补译牵引绳握持、伸手扣绳、拉紧前倾、材质、规则校验与更新说明。"
   },
   {
     "Author": "Rayla Petal",
     "Name": "Corruption · 简中（Oishii Nana）",
     "InternalName": "OishiiNanaCorruption",
-    "AssemblyVersion": "0.4.3.5",
+    "AssemblyVersion": "0.4.3.6",
     "Description": "仅限成年人（18+）。原作者 Rayla Petal，简中维护 Oishii Nana。请勿与原版同时启用。与原版共用本机角色进度、动作和设置，首次加载自动备份。双方在附近播放各自选定的模组动画时获得经验与兴奋度。可解锁阶段、羁绊和称号，使用罪币购物，也可选择开启怀孕系统。进度保存在本机。\r\n需要 Penumbra、SimpleHeels 及 Lightless 等同步服务。Slappy & Grabby 和 Cummy 可二选一联动，Glamourer、Moodles 和 Intiface Central 为可选插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Oishii-Nana/oishii-nana",
@@ -164,10 +164,10 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798713135,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.3.5-ec23f9dcf8d033ab44fa1fb66dbd9de46e460ae2ddea6ffebea2791557d12af6.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.3.5-ec23f9dcf8d033ab44fa1fb66dbd9de46e460ae2ddea6ffebea2791557d12af6.zip",
-    "Changelog": "同步 0.4.3.5，支持 Slappy 或 Cummy 联动、组合外观及孕肚增长。保留本机外观检查、进度、动作和设置共享及首次备份。"
+    "LastUpdate": 1798714906,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.3.6-1dfaa4c3604a1265267316e86dd38271d36dbf459f1c4dadbca25e4a46d51811.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.3.6-1dfaa4c3604a1265267316e86dd38271d36dbf459f1c4dadbca25e4a46d51811.zip",
+    "Changelog": "补译孕肚预览与调整、Slappy 联动接口、搭档模拟和状态提示。"
   },
   {
     "Author": "SoloDance",
