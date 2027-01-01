@@ -56,3 +56,4 @@
 | [Plappy-1.0.1.2-source.zip](./Plappy-1.0.1.2-source.zip) | 320177 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/Plappy-1.0.1.2-source.zip) |
 | [OishiiNanaEntwine-1.9.2.1-zh5-source.zip](./OishiiNanaEntwine-1.9.2.1-zh5-source.zip) | 23981601 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaEntwine-1.9.2.1-zh5-source.zip) |
 | [OishiiNanaCorruption-0.4.3.6-zh3-source.zip](./OishiiNanaCorruption-0.4.3.6-zh3-source.zip) | 2459069 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaCorruption-0.4.3.6-zh3-source.zip) |
+| [OishiiNanaCorruption-0.4.5.0-zh3-source.zip](./OishiiNanaCorruption-0.4.5.0-zh3-source.zip) | 3115214 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaCorruption-0.4.5.0-zh3-source.zip) |
