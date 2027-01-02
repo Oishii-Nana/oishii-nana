@@ -59,3 +59,4 @@
 | [OishiiNanaCorruption-0.4.5.0-zh3-source.zip](./OishiiNanaCorruption-0.4.5.0-zh3-source.zip) | 3115214 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaCorruption-0.4.5.0-zh3-source.zip) |
 | [OishiiNanaSlappy-0.2.56.0-zh4-source.zip](./OishiiNanaSlappy-0.2.56.0-zh4-source.zip) | 91457150 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaSlappy-0.2.56.0-zh4-source.zip) |
 | [OishiiNanaCorruption-0.4.5.1-zh3-source.zip](./OishiiNanaCorruption-0.4.5.1-zh3-source.zip) | 3115853 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaCorruption-0.4.5.1-zh3-source.zip) |
+| [OishiiNanaSlappy-0.2.83.0-zh4-source.zip](./OishiiNanaSlappy-0.2.83.0-zh4-source.zip) | 91734092 | [ZIP](https://raw.githubusercontent.com/Oishii-Nana/oishii-nana/main/archives/sources/OishiiNanaSlappy-0.2.83.0-zh4-source.zip) |

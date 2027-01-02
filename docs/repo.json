@@ -142,14 +142,14 @@
     "InternalName": "OishiiNanaSlappy",
     "Author": "CandyApple",
     "Description": "仅限 18 岁以上用户。\n支持 Plappy 多人动画同步。双方安装 Plappy 并完成配对后，可在「同意设置」中管理动画邀请。\n\n按住抓握键（Alt）并点击角色身体：轻点一下即可拍打，按住不放则会抓住并拉动。你的角色会伸出手，松开后，被拉动的部位会晃动回弹。\n\n- 双侧抓握（Ctrl）：同时抓住两侧臀部或双乳。\n- 锁定抓握（L）：松开鼠标后，双手仍会保持抓握。\n- 上下镜像（.）：双侧抓握时，一侧向上移动，另一侧向下移动。\n- 牵起对方的手走动，对方就会跟着你走，NPC 也可以。\n- 牵引（/slappy leash）：可对 NPC、自己的宠物或同意的配对好友使用牵引绳、链条、伸缩绳、手铐等。\n\n同步：使用同步码与好友配对，即可互相看到抓握和牵引动作。牵手时，双方会一起走动，后移动的人带路。牵手或牵引前，系统会先征求配对好友的同意，除非对方已选择始终允许。\n\n设置：/slappy",
-    "AssemblyVersion": "0.2.83.0",
+    "AssemblyVersion": "0.2.93.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798820477,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.83.0-aebfdf8f5494390b40d321e2ae0ab2fd46aa36ec183dca11d35186d950eb29bd.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.83.0-aebfdf8f5494390b40d321e2ae0ab2fd46aa36ec183dca11d35186d950eb29bd.zip",
+    "LastUpdate": 1798898573,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.93.0-608db77befda335a8cdc6cc703d427ac96178c016ce50a974e848e4aef82823f.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaSlappy-0.2.93.0-608db77befda335a8cdc6cc703d427ac96178c016ce50a974e848e4aef82823f.zip",
     "Punchline": "亲手抓握、拍打、牵手或牵引角色，并与配对好友同步（18+）",
     "Tags": [
       "physics",
@@ -170,7 +170,7 @@
     "LoadPriority": 0,
     "AcceptsFeedback": false,
     "IconUrl": "https://raw.githubusercontent.com/CandyAppleUwU/SlappyGrabby/main/images/icon.png",
-    "Changelog": "同步上游 0.2.83.0。补译抱姿互换、手脚位置调整、牵手与牵引、道具交互按键、遮挡优化及 Plappy 播放时的 DPS 窗口设置。保留搭档中文名、外观识别与预设同步。"
+    "Changelog": "同步上游 0.2.93.0。补译台球难度和辅助线、棋盘与牌桌提示、坐姿微调、角色扮演道具及泳池操作。保留搭档中文名、外观识别、牵引汉化和共享预设。"
   },
   {
     "Name": "Oathbound · 简中（Oishii Nana）",
