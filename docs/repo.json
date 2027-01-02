@@ -210,7 +210,7 @@
     "Author": "Rayla Petal",
     "Name": "Corruption · 简中（Oishii Nana）",
     "InternalName": "OishiiNanaCorruption",
-    "AssemblyVersion": "0.4.5.2",
+    "AssemblyVersion": "0.4.5.3",
     "Description": "仅限成年人（18+）。原作者 Rayla Petal，简中维护 Oishii Nana。请勿与原版同时启用。与原版共用本机角色进度、动作和设置，首次加载自动备份。双方在附近播放各自选定的模组动画时获得经验与兴奋度。可解锁阶段、羁绊和称号，使用罪币购物，也可选择开启怀孕系统。进度保存在本机。\n需要 Penumbra、SimpleHeels 及 Lightless 等同步服务。Slappy & Grabby 和 Cummy 可单独或同时联动，需要 Glamourer 进行外观识别。Moodles 和 Intiface Central 为可选插件。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Oishii-Nana/oishii-nana",
@@ -234,10 +234,10 @@
     "AcceptsFeedback": false,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798821067,
-    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.5.2-2d03cbf5d563ebb5dc37f981b57107e3f4036b694856391e73f4dacf414f6a23.zip",
-    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.5.2-2d03cbf5d563ebb5dc37f981b57107e3f4036b694856391e73f4dacf414f6a23.zip",
-    "Changelog": "修复附近玩家因缺少 Glamourer 数据而无法识别的问题。仅自己使用 Glamourer 当前外观检查，其他玩家恢复 0.4.5.0 的本体与显示模型检查。"
+    "LastUpdate": 1798892729,
+    "DownloadLinkInstall": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.5.3-ee376bd3551fc1344bbb376286dae80fa22398ae849a43cd8cdbc2516d7a4eb0.zip",
+    "DownloadLinkUpdate": "https://oishii-nana.github.io/oishii-nana/OishiiNanaCorruption-0.4.5.3-ee376bd3551fc1344bbb376286dae80fa22398ae849a43cd8cdbc2516d7a4eb0.zip",
+    "Changelog": "自己与附近玩家统一按 Glamourer 当前显示的种族识别，不再读取角色本体种族。附近玩家改为读取 Lightless 同步后显示在模型上的种族，修复换装后单向不可见及羁绊申请无法送达；外观未就绪时显示等待状态，重绘、同步或重连完成后自动恢复。双方需使用 0.4.5.3。"
   },
   {
     "Author": "SoloDance",
